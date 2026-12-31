@@ -20,15 +20,19 @@
 - Customers who left are older on average (44.8 vs 37.4 years); churn peaks in the 50–59 age band (56.0%).
 - Female customers churn at 25.1% vs 16.5% for male customers in this dataset. This is flagged for a fairness review before any real-world use of sensitive attributes.
 
+## Feature preparation
+
+Identifiers (`RowNumber`, `CustomerId`, `Surname`) were removed, categorical variables were one-hot encoded, and five business-informed features were engineered: `BalanceSalaryRatio`, `ZeroBalance`, `TenureByAge`, `BalancePerProduct`, and `SingleProduct`. The resulting dataset contains 16 numeric predictors plus the target. A stratified 80/20 split produced 8,000 training rows (20.38% churn) and 2,000 test rows (20.35% churn). Scaling will be fitted inside the modelling pipeline on training data only to prevent leakage.
+
 ## Project structure
 
 ```text
-data/        Churn_Modelling.csv
-notebooks/   01_data_understanding.ipynb
-             02_eda_charts.ipynb
-reports/     eda_dashboard.png, day1_notes.md, day2_notes.md, charts/
-scripts/     make_eda_dashboard.py
-```
+data/        Churn_Modelling.csv, processed/train.csv, processed/test.csv
+notebooks/   01_day1_data_understanding.ipynb
+             02_day2_eda_charts.ipynb
+             03_feature_preparation.ipynb
+reports/     eda_dashboard.png, feature_preparation_notes.md, charts/
+scripts/     make_eda_dashboard.py, prepare_features.py
 
 ## Plan
 
