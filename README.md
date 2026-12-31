@@ -2,9 +2,9 @@
 
 **Problem:** Banks lose revenue when customers leave. This project predicts which customers are likely to churn so retention teams can act before they exit.
 
-**Author:** Eche Ngbede — data professional with banking experience, positioning into data science.
+**Author:** Eche James Ngbede — data professional with banking experience, positioning into data science.
 
-**Data:** Public Bank Customer Churn dataset (Churn_Modelling.csv), 10,000 customers. Target: `Exited` (1 = left, 0 = stayed). This is a public practice dataset, not employer/customer data.
+**Data:** Public Bank Customer Churn dataset (`Churn_Modelling.csv`), 10,000 customers. Target: `Exited` (1 = left, 0 = stayed). This is a public practice dataset, not employer or customer data.
 
 **Status:** Data profiling and exploratory data analysis (EDA) complete. Feature preparation and modelling are next — no model results are claimed yet.
 
@@ -24,14 +24,16 @@
 
 ```text
 data/        Churn_Modelling.csv
-notebooks/   01_data_understanding.ipynb
-             02_eda_charts.ipynb
-reports/     eda_dashboard.png, 1_notes.md, 2_notes.md, charts/
+notebooks/   01_day1_data_understanding.ipynb
+             02_day2_eda_charts.ipynb
+reports/     eda_dashboard.png, day1_notes.md, day2_notes.md, charts/
 scripts/     make_eda_dashboard.py
 ```
 
 ## Plan
-EDA -> feature engineering -> Logistic Regression baseline -> Random Forest / Gradient Boosting -> evaluation with ROC-AUC, F1, precision/recall on held-out data -> retention recommendations.
+
+EDA → feature engineering → Logistic Regression baseline → Random Forest / Gradient Boosting → evaluation with ROC-AUC, F1, precision and recall on held-out data → retention recommendations.
 
 ## Tools
-Python, Pandas, NumPy, scikit-learn, Matplotlib/Seaborn, Jupyter.
+
+Python, Pandas, NumPy, scikit-learn, Matplotlib, Jupyter.
