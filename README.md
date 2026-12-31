@@ -24,8 +24,8 @@
 
 ```text
 data/        Churn_Modelling.csv
-notebooks/   01_day1_data_understanding.ipynb
-             02_day2_eda_charts.ipynb
+notebooks/   01_data_understanding.ipynb
+             02_eda_charts.ipynb
 reports/     eda_dashboard.png, day1_notes.md, day2_notes.md, charts/
 scripts/     make_eda_dashboard.py
 ```
